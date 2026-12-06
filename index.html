@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>وب‌سنج | بررسی دسترس‌پذیری و چیدمان</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><div class="shell masthead"><strong>◈ وب‌سنج</strong><a href="#case-study">مطالعهٔ موردی</a></div></header>
+  <main class="shell">
+    <section class="intro">
+      <h1>صفحه‌ات در موبایل<br>چطور کار می‌کند؟</h1>
+      <p>کد HTML را بررسی کن و محل بیرون‌زدگی، ورودی بدون برچسب و متن کم‌کنتراست را پیدا کن.</p>
+    </section>
+    <section class="card" aria-labelledby="audit-title">
+      <h2 id="audit-title">بررسی صفحه</h2>
+      <p>HTML و CSS درون‌خطی در همین مرورگر بررسی می‌شوند. برای شروع، نمونهٔ تمرینی را بارگذاری کن.</p>
+      <form id="audit">
+        <label for="source">کد HTML</label>
+        <textarea id="source" dir="ltr" spellcheck="false" required maxlength="250000" rows="6"></textarea>
+        <div class="actions">
+          <button type="submit">اجرای بررسی</button>
+          <button id="sample" class="secondary" type="button">نمونهٔ تمرینی</button>
+          <button id="download" class="secondary" type="button" disabled>دریافت گزارش JSON</button>
+        </div>
+      </form>
+      <p id="status" role="status"></p>
+    </section>
+    <section id="results" class="results" aria-label="نتایج بررسی"></section>
+    <div id="measurement" aria-hidden="true"></div>
+    <section id="case-study" class="card case">
+      <h2>مطالعهٔ موردی دیجیکالا استور</h2>
+      <p>در دموی زنده، فیلد جستجوی سربرگ در نمای دسترس‌پذیری یک کادر متنی بدون نام بود. متن راهنما به شکل placeholder وجود داشت. بررسی نمونهٔ زیر از روی همین یافته بازسازی شده است.</p>
+      <div class="actions">
+        <button id="before" class="secondary" type="button">بررسی نمونهٔ قبل</button>
+        <button id="after" class="secondary" type="button">بررسی نمونهٔ اصلاح‌شده</button>
+        <a href="https://sadegh-rasouli.github.io/digikala-store/">دموی زندهٔ فروشگاه</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
